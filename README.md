@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Mahedhar-35/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Mahedhar-35/Leetcode/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Mahedhar-35/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Mahedhar-35/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Mahedhar-35/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Mahedhar-35/Leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Mahedhar-35/Leetcode/tree/master/0343-integer-break) |
@@ -1044,6 +1045,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Mahedhar-35/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Mahedhar-35/Leetcode/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
