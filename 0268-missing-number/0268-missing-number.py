@@ -4,7 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        M=max(nums)
-        arr=[x for x in range(M+1)]
-        res=[x for x in arr if x not in nums]
-        return res[0] if res!=[] else M+1
+        for i in range(len(nums)):
+            if i not in nums:
+                return i
+        return len(nums)
