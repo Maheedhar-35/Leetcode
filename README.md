@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0786-k-th-smallest-prime-fraction](https://github.com/Mahedhar-35/Leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0792-number-of-matching-subsequences](https://github.com/Mahedhar-35/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0825-friends-of-appropriate-ages](https://github.com/Mahedhar-35/Leetcode/tree/master/0825-friends-of-appropriate-ages) |
+| [0870-advantage-shuffle](https://github.com/Mahedhar-35/Leetcode/tree/master/0870-advantage-shuffle) |
 | [0888-fair-candy-swap](https://github.com/Mahedhar-35/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/Mahedhar-35/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0910-smallest-range-ii](https://github.com/Mahedhar-35/Leetcode/tree/master/0910-smallest-range-ii) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/Mahedhar-35/Leetcode/tree/master/0763-partition-labels) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Mahedhar-35/Leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0825-friends-of-appropriate-ages](https://github.com/Mahedhar-35/Leetcode/tree/master/0825-friends-of-appropriate-ages) |
+| [0870-advantage-shuffle](https://github.com/Mahedhar-35/Leetcode/tree/master/0870-advantage-shuffle) |
 | [0905-sort-array-by-parity](https://github.com/Mahedhar-35/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Mahedhar-35/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mahedhar-35/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -831,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/Mahedhar-35/Leetcode/tree/master/0670-maximum-swap) |
 | [0738-monotone-increasing-digits](https://github.com/Mahedhar-35/Leetcode/tree/master/0738-monotone-increasing-digits) |
 | [0763-partition-labels](https://github.com/Mahedhar-35/Leetcode/tree/master/0763-partition-labels) |
+| [0870-advantage-shuffle](https://github.com/Mahedhar-35/Leetcode/tree/master/0870-advantage-shuffle) |
 | [0910-smallest-range-ii](https://github.com/Mahedhar-35/Leetcode/tree/master/0910-smallest-range-ii) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Mahedhar-35/Leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Mahedhar-35/Leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -900,6 +903,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Mahedhar-35/Leetcode/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/Mahedhar-35/Leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0825-friends-of-appropriate-ages](https://github.com/Mahedhar-35/Leetcode/tree/master/0825-friends-of-appropriate-ages) |
+| [0870-advantage-shuffle](https://github.com/Mahedhar-35/Leetcode/tree/master/0870-advantage-shuffle) |
 | [0888-fair-candy-swap](https://github.com/Mahedhar-35/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/Mahedhar-35/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0910-smallest-range-ii](https://github.com/Mahedhar-35/Leetcode/tree/master/0910-smallest-range-ii) |
